@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Student Management System</h1>
+      <button id="themeBtn">🌙</button>
+    </header>
+
+    <main>
+      <section id="studentFormSection" class="form-section">
+        <h2>Add Student</h2>
+        <p id="formMessage"></p>
+        <form action="" id="studentForm">
+          <div class="form-group">
+            <label for="studentName">Name:</label>
+            <input
+              type="text"
+              id="studentName"
+              placeholder="enter student name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="studentAge">Age:</label>
+            <input
+              type="number"
+              id="studentAge"
+              placeholder="Enter age"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="studentGender">Gender:</label>
+            <select name="" id="studentGender" required>
+              <option value="">Select gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="studentDepartment">Department</label>
+
+            <input
+              type="text"
+              id="studentDepartment"
+              placeholder="Enter department"
+              required
+            />
+          </div>
+
+          <button type="submit" id="submitStudentBtn">Add Student</button>
+          <button type="button" id="cancelBtn">Cancel</button>
+        </form>
+      </section>
+      <section class="dashboard">
+        <div class="card">
+          <h3>Total Students</h3>
+          <p id="totalStudents">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Male</h3>
+          <p id="maleStudents">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Female</h3>
+          <p id="femaleStudents">0</p>
+        </div>
+      </section>
+
+      <p id="formMessage"></p>
+      <section class="student-section">
+        <h2>Students</h2>
+        <p id="searchResultCount"></p>
+        <div class="controls">
+          <input type="text" id="searchInput" placeholder="Search student..." />
+
+          <button id="addStudentBtn">+ Add Student</button>
+        </div>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Department</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody id="studentTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>
