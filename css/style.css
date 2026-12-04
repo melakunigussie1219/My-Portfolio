@@ -670,3 +670,25 @@ body {
     background-color: #34D399;
     color: #111827;
 }
+
+
+/* Contact Form Status Messages */
+
+#form-status {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#form-status.success {
+    color: #34D399;
+}
+
+#form-status.error {
+    color: #EF4444;
+}
+
+.contact-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

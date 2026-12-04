@@ -71,6 +71,7 @@
           action="https://formspree.io/f/xbggeyrz"
           class="contact-form"
           method="POST"
+          id="contact-form"
         >
           <label for="name">Your Name</label>
           <input
@@ -108,10 +109,12 @@
             required
           ></textarea>
           <input type="hidden" name="_subject" value="New Portfolio Message" />
-          
+          <p id="form-status" role="status" aria-live="polite"></p>
           <button type="submit">Send Message</button>
         </form>
       </div>
     </section>
+
+    <script src="js/contact.js"></script>
   </body>
 </html>
