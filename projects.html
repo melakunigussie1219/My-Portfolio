@@ -1,70 +1,126 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects | Melaku</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
     <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">MELAKU.DEV</a>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
+        <nav class="navbar">
+            <a href="index.html" class="logo">MELAKU.DEVE</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section class="projects">
-      <div class="projects-header">
-        <p class="section-subtitle">MY RECENT WORK</p>
-        <h1>My <span>Projects</span></h1>
-        <p>
-          Here are some of the projects I have developed and practiced while
-          learning programming.
-        </p>
-      </div>
+  
+    <main>
+        <section class="projects">
 
-      <div class="projects-container">
-        <div class="project-card">
-          <div class="project-image">
-            <h2>01</h2>
-          </div>
+            <div class="projects-header">
+                <p class="section-subtitle">MY RECENT WORK</p>
+                <h1>Featured <span>Projects</span></h1>
 
-          <div class="project-info">
-            <h3>Student Management System</h3>
-            <p>
-              A system designed to manage student information, including adding,
-              editing, and deleting student records.
-            </p>
+                
+                  
+<p>
+    I enjoy turning ideas into practical web applications.
+    These projects showcase my skills in frontend development,
+    problem-solving, and building user-friendly applications.
+</p>
 
-            <p class="project-tech">HTML · CSS · JavaScript</p>
-            <a href="projects/student-management-system" class="project-link">View Project →</a>
-          </div>
-        </div>
 
-        <div class="project-card">
-          <div class="project-image">
-            <h2>02</h2>
-          </div>
+             </div>
 
-          <div class="project-info">
-            <h3>Expense Tracker</h3>
-            <p>
-              A simple application for recording, managing, and tracking daily
-              expenses.
-            </p>
+            <div class="projects-container">
 
-            <p class="project-tech">HTML · CSS · JavaScript</p>
-            <a href="projects/expense-tracker" class="project-link">View Project →</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </body>
+                
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/student-management.png"
+                             alt="Student Management System screenshot">
+                    </div>
+
+                    <div class="project-info">
+                        <h2>Student Management System</h2>
+
+                        <p>
+                            A web-based application for managing student
+                            records. It allows users to add, edit, delete,
+                            search, and manage student information.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            
+                        </div>
+
+                        <div class="project-links">
+                            <a href="projects/student-management-system"
+                               class="project-link"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Project →
+                            </a>
+                        </div>  
+                    </div>
+                </article>
+
+                
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/expense-tracker.png"
+                             alt="Expense Tracker screenshot">
+                    </div>
+
+                    <div class="project-info">
+                        <h2>Expense Tracker</h2>
+
+                        <p>
+                            A simple web application for recording and
+                            tracking daily income and expenses. It helps
+                            users organize their financial activities.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="projects/expense-tracker"
+                               class="project-link"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Project →
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    
+    <footer class="footer">
+        <p>&copy; 2026 Melaku. All Rights Reserved.</p>
+        <p>Designed and developed by Melaku</p>
+    </footer>
+
+</body>
 </html>

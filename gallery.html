@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gallery | MELAKU</title>
+    <title>Gallery | Melaku</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -12,14 +12,15 @@
         <a href="index.html" class="logo">MELAKU.DEV</a>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
+<main>
     <section class="gallery">
       <div class="gallery-header">
         <p class="section-subtitle">MY COLLECTION</p>
@@ -30,20 +31,101 @@
         </p>
       </div>
 
-      <div class="gallery-container">
-        <div class="gallery-card">
-          <img
-            src="images/studentManagement.png"
-            alt="Student Management Project"
-          />
-          <h3>Student Management</h3>
+       <div class="gallery-container">
+
+                <article class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="images/student-management.png"
+                             alt="Student Management System screenshot">
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Student Management System</h3>
+                        <p>A web application for managing student records.</p>
+                    </div>
+                </article>
+
+                <article class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="images/expense-tracker.png"
+                             alt="Expense Tracker screenshot">
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Expense Tracker</h3>
+                        <p>A web application for tracking income and expenses.</p>
+                    </div>
+                </article>
+
+                  <article class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="images/code-expense-tracker.png"
+                             alt="Expense Tracker screenshot">
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Expense Tracker Code</h3>
+                        <p>Some code of expense tracker while doing the project.</p>
+                    </div>
+                </article>
+
+                 <article class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="images/student-management-code.png"
+                             alt="Expense Tracker screenshot">
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Student Management Code</h3>
+                        <p>Some code of student management while doing the project.</p>
+                    </div>
+                </article>
+
+            </div>
+
+
+
+<section class="media-section">
+
+    <div class="media-header">
+        <p class="section-subtitle">MORE ABOUT ME</p>
+        <h2>Audio & <span>Video</span></h2>
+        <p>
+            Get to know me better through my personal introduction
+            and video presentation.
+        </p>
+    </div>
+
+    <div class="media-container">
+
+        
+        <div class="media-card">
+            <h3>My Audio Introduction</h3>
+            <p>Listen to my personal introduction.</p>
+
+            <audio controls>
+                <source src="media/introduction.mp3" type="audio/mpeg">
+                Your browser does not support audio playback.
+            </audio>
         </div>
 
-        <div class="gallery-card">
-          <img src="images/expenseTracker.png" alt="Expense Tracker Project" />
-          <h3>Expense Tracker</h3>
+        
+        <div class="media-card">
+            <h3>My Video Introduction</h3>
+            <p>Learn more about my journey and interests.</p>
+
+            <video controls poster="images/video-poster.jpg">
+                <source src="media/introduction.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
         </div>
-      </div>
+
+    </div>
+
     </section>
+
+  </section>
+
+</main>
+ <footer class="footer">
+        <p>&copy; 2026 Melaku. All Rights Reserved.</p>
+        <p>Designed and developed by Melaku</p>
+    </footer>
   </body>
 </html>
